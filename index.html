@@ -1,0 +1,612 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armenia Nexus - Building a Stronger Armenia Together</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#1C3F95',secondary:'#E13428'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        .font-montserrat { font-family: 'Montserrat', sans-serif; }
+        .font-opensans { font-family: 'Open Sans', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(135deg, rgba(28, 63, 149, 0.9) 0%, rgba(225, 52, 40, 0.8) 100%),
+                        url('https://readdy.ai/api/search-image?query=Professional%20Armenian%20political%20leader%20Gurgen%20Simonyan%20standing%20confidently%20in%20modern%20office%20setting%20with%20Armenian%20flag%20elements%2C%20patriotic%20atmosphere%2C%20professional%20lighting%2C%20modern%20political%20campaign%20style%2C%20clean%20background%20with%20subtle%20Armenian%20cultural%20elements&width=1920&height=1080&seq=hero-gurgen&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .sticky-header {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+            transition: all 0.3s ease;
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #1C3F95 0%, #2952B8 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #152E7A 0%, #1C3F95 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(28, 63, 149, 0.3);
+        }
+        .btn-secondary {
+            background: linear-gradient(135deg, #E13428 0%, #F5421F 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background: linear-gradient(135deg, #C12A20 0%, #E13428 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(225, 52, 40, 0.3);
+        }
+        .flag-pattern {
+            background: linear-gradient(90deg, #E13428 33.33%, #1C3F95 33.33%, #1C3F95 66.66%, #F5821F 66.66%);
+            height: 4px;
+        }
+    </style>
+</head>
+<body class="font-opensans bg-white">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
+        <div class="flag-pattern"></div>
+        <div class="container mx-auto px-6 py-4">
+            <nav class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <!-- <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">AN</span>
+                    </div> -->
+                    <div> <img style="width: 150px; height: 60px;" src="1.png"></div>
+                </div>
+                
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-primary transition-colors font-medium">About</a>
+                    <a href="#events" class="text-gray-700 hover:text-primary transition-colors font-medium">Events</a>
+                    <a href="#news" class="text-gray-700 hover:text-primary transition-colors font-medium">News</a>
+                    <a href="#shop" class="text-gray-700 hover:text-primary transition-colors font-medium">Shop</a>
+                    <a href="#contact" class="text-gray-700 hover:text-primary transition-colors font-medium">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <div class="hidden md:flex items-center space-x-3">
+                        <button class="text-gray-600 hover:text-primary transition-colors">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-search-line"></i>
+                            </div>
+                        </button>
+                        <select class="bg-transparent border-none text-sm text-gray-600 pr-8">
+                            <option>EN</option>
+                            <option>ARM</option>
+                        </select>
+                    </div>
+                    <button class="btn-primary text-white px-6 py-2 !rounded-button font-medium whitespace-nowrap">Join Us</button>
+                    <button class="lg:hidden text-gray-700">
+                        <div class="w-6 h-6 flex items-center justify-center">
+                            <i class="ri-menu-line ri-lg"></i>
+                        </div>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h1 class="font-montserrat font-bold text-5xl lg:text-6xl leading-tight mb-6">
+                        Building a <span class="text-orange-400">Stronger Armenia</span> Together
+                    </h1>
+                    <p class="text-xl leading-relaxed mb-8 text-gray-100">
+                        Join Gurgen Simonyan and the Armenia Nexus movement in creating a prosperous, democratic, and united Armenia. Together, we can build a nation that serves all its citizens with integrity, innovation, and hope.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="btn-primary text-white px-8 py-4 !rounded-button font-semibold text-lg whitespace-nowrap flex items-center justify-center space-x-2">
+                            <span>Join Our Movement</span>
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-arrow-right-line"></i>
+                            </div>
+                        </button>
+                        <button class="btn-secondary text-white px-8 py-4 !rounded-button font-semibold text-lg whitespace-nowrap flex items-center justify-center space-x-2">
+                            <span>Donate Now</span>
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-heart-line"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="hidden lg:block">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-2xl transform rotate-3"></div>
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20portrait%20of%20Armenian%20political%20leader%20Gurgen%20Simonyan%20in%20formal%20business%20attire%2C%20confident%20expression%2C%20modern%20office%20background%2C%20high%20quality%20professional%20photography%2C%20patriotic%20atmosphere%20with%20subtle%20Armenian%20elements&width=600&height=800&seq=gurgen-portrait&orientation=portrait" 
+                             alt="Gurgen Simonyan" 
+                             class="relative rounded-2xl shadow-2xl w-full h-auto object-cover object-top">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-montserrat font-bold text-4xl text-gray-900 mb-6">About Armenia Nexus</h2>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-6">
+                        Armenia Nexus represents a new generation of political leadership committed to transparency, innovation, and inclusive governance. Under the visionary leadership of Gurgen Simonyan, we are building bridges between tradition and progress.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-8">
+                        Our mission is to create a prosperous Armenia where every citizen has the opportunity to thrive, where democratic values are upheld, and where our rich cultural heritage guides us toward a brighter future.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">50K+</div>
+                            <div class="text-gray-600">Supporters</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">25</div>
+                            <div class="text-gray-600">Cities</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary mb-2">100+</div>
+                            <div class="text-gray-600">Events</div>
+                        </div>
+                    </div>
+                    <button class="btn-primary text-white px-6 py-3 !rounded-button font-medium whitespace-nowrap">Learn More About Us</button>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <img src="https://readdy.ai/api/search-image?query=Armenian%20political%20rally%20with%20enthusiastic%20supporters%20holding%20flags%20and%20banners%2C%20democratic%20gathering%2C%20patriotic%20atmosphere%2C%20crowd%20of%20diverse%20Armenian%20citizens%2C%20modern%20political%20campaign%20event&width=400&height=300&seq=rally-1&orientation=landscape" 
+                         alt="Political Rally" 
+                         class="rounded-lg shadow-lg object-cover object-top h-48 w-full">
+                    <img src="https://readdy.ai/api/search-image?query=Gurgen%20Simonyan%20meeting%20with%20Armenian%20community%20leaders%20in%20formal%20setting%2C%20handshakes%20and%20discussions%2C%20professional%20political%20meeting%2C%20democratic%20engagement%2C%20modern%20conference%20room&width=400&height=300&seq=meeting-1&orientation=landscape" 
+                         alt="Community Meeting" 
+                         class="rounded-lg shadow-lg object-cover object-top h-48 w-full mt-8">
+                    <img src="https://readdy.ai/api/search-image?query=Armenian%20youth%20volunteers%20working%20together%20on%20community%20project%2C%20diverse%20young%20people%2C%20patriotic%20service%2C%20modern%20civic%20engagement%2C%20collaborative%20atmosphere&width=400&height=300&seq=volunteers-1&orientation=landscape" 
+                         alt="Youth Volunteers" 
+                         class="rounded-lg shadow-lg object-cover object-top h-48 w-full -mt-8">
+                    <img src="https://readdy.ai/api/search-image?query=Armenian%20flag%20waving%20proudly%20against%20blue%20sky%2C%20national%20symbol%2C%20patriotic%20pride%2C%20democratic%20values%2C%20freedom%20and%20independence%2C%20high%20quality%20photography&width=400&height=300&seq=flag-1&orientation=landscape" 
+                         alt="Armenian Flag" 
+                         class="rounded-lg shadow-lg object-cover object-top h-48 w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="events" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-montserrat font-bold text-4xl text-gray-900 mb-4">Upcoming Events</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Join us at our upcoming events and be part of the change Armenia needs. Connect with fellow citizens and learn about our vision for the future.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Modern%20political%20town%20hall%20meeting%20in%20Armenia%2C%20Gurgen%20Simonyan%20speaking%20to%20engaged%20audience%2C%20democratic%20discussion%2C%20professional%20venue%2C%20community%20engagement%2C%20patriotic%20atmosphere&width=400&height=250&seq=townhall-1&orientation=landscape" 
+                         alt="Town Hall Meeting" 
+                         class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <div class="w-4 h-4 flex items-center justify-center mr-2">
+                                <i class="ri-calendar-line"></i>
+                            </div>
+                            March 15, 2025
+                        </div>
+                        <h3 class="font-montserrat font-semibold text-xl text-gray-900 mb-3">Town Hall: Future of Armenian Economy</h3>
+                        <p class="text-gray-600 mb-4">Join Gurgen Simonyan for an open discussion about economic policies and job creation strategies for Armenia's future.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <div class="w-4 h-4 flex items-center justify-center mr-2">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            Yerevan Convention Center
+                        </div>
+                        <button class="text-primary font-medium hover:text-primary/80 transition-colors">Register Now →</button>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Armenian%20youth%20political%20engagement%20event%2C%20young%20people%20discussing%20democracy%20and%20future%2C%20modern%20conference%20setting%2C%20diverse%20youth%20participants%2C%20inspiring%20atmosphere&width=400&height=250&seq=youth-event&orientation=landscape" 
+                         alt="Youth Summit" 
+                         class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <div class="w-4 h-4 flex items-center justify-center mr-2">
+                                <i class="ri-calendar-line"></i>
+                            </div>
+                            March 22, 2025
+                        </div>
+                        <h3 class="font-montserrat font-semibold text-xl text-gray-900 mb-3">Youth Leadership Summit</h3>
+                        <p class="text-gray-600 mb-4">Empowering the next generation of Armenian leaders through workshops, networking, and mentorship opportunities.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <div class="w-4 h-4 flex items-center justify-center mr-2">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            American University of Armenia
+                        </div>
+                        <button class="text-primary font-medium hover:text-primary/80 transition-colors">Register Now →</button>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Armenian%20diaspora%20community%20gathering%2C%20international%20Armenian%20families%20celebrating%20culture%2C%20traditional%20and%20modern%20elements%2C%20unity%20and%20heritage%2C%20festive%20atmosphere&width=400&height=250&seq=diaspora-event&orientation=landscape" 
+                         alt="Diaspora Outreach" 
+                         class="w-full h-48 object-cover object-top">
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <div class="w-4 h-4 flex items-center justify-center mr-2">
+                                <i class="ri-calendar-line"></i>
+                            </div>
+                            April 5, 2025
+                        </div>
+                        <h3 class="font-montserrat font-semibold text-xl text-gray-900 mb-3">Diaspora Outreach Program</h3>
+                        <p class="text-gray-600 mb-4">Connecting with Armenian communities worldwide to strengthen our global network and shared vision.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <div class="w-4 h-4 flex items-center justify-center mr-2">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            Los Angeles, CA
+                        </div>
+                        <button class="text-primary font-medium hover:text-primary/80 transition-colors">Register Now →</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="btn-primary text-white px-8 py-3 !rounded-button font-medium whitespace-nowrap">View All Events</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-primary">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="font-montserrat font-bold text-4xl text-white mb-6">Ready to Make a Difference?</h2>
+            <p class="text-xl text-blue-100 mb-8 max-w-3xl mx-auto">
+                Your voice matters. Your participation shapes Armenia's future. Join thousands of citizens who are already part of the Armenia Nexus movement for positive change.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="btn-secondary text-white px-8 py-4 !rounded-button font-semibold text-lg whitespace-nowrap flex items-center justify-center space-x-2">
+                    <span>Become a Member</span>
+                    <div class="w-5 h-5 flex items-center justify-center">
+                        <i class="ri-user-add-line"></i>
+                    </div>
+                </button>
+                <button class="bg-white text-primary px-8 py-4 !rounded-button font-semibold text-lg whitespace-nowrap hover:bg-gray-50 transition-colors flex items-center justify-center space-x-2">
+                    <span>Support Our Cause</span>
+                    <div class="w-5 h-5 flex items-center justify-center">
+                        <i class="ri-hand-heart-line"></i>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="news" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-montserrat font-bold text-4xl text-gray-900 mb-4">Latest News & Press</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Stay informed about Armenia Nexus activities, policy positions, and Gurgen Simonyan's latest initiatives for Armenia's progress.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2">
+                    <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden mb-8">
+                        <img src="https://readdy.ai/api/search-image?query=Gurgen%20Simonyan%20giving%20important%20policy%20speech%20at%20Armenian%20parliament%2C%20professional%20political%20setting%2C%20democratic%20governance%2C%20formal%20government%20building%2C%20serious%20political%20discourse&width=800&height=400&seq=policy-speech&orientation=landscape" 
+                             alt="Policy Speech" 
+                             class="w-full h-64 object-cover object-top">
+                        <div class="p-8">
+                            <div class="flex items-center text-sm text-gray-500 mb-3">
+                                <span class="bg-secondary text-white px-3 py-1 rounded-full text-xs font-medium mr-3">Breaking News</span>
+                                <span>March 10, 2025</span>
+                            </div>
+                            <h3 class="font-montserrat font-bold text-2xl text-gray-900 mb-4">Armenia Nexus Unveils Comprehensive Economic Reform Plan</h3>
+                            <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                                Gurgen Simonyan presents a detailed roadmap for economic transformation, focusing on digital innovation, sustainable development, and job creation for all Armenian citizens.
+                            </p>
+                            <button class="text-primary font-semibold hover:text-primary/80 transition-colors">Read Full Article →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="card-hover bg-white rounded-xl shadow-lg p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <span>March 8, 2025</span>
+                        </div>
+                        <h4 class="font-montserrat font-semibold text-lg text-gray-900 mb-3">International Media Highlights Armenia Nexus Vision</h4>
+                        <p class="text-gray-600 text-sm mb-3">Reuters and BBC feature exclusive interviews with Gurgen Simonyan about Armenia's democratic future.</p>
+                        <button class="text-primary font-medium text-sm hover:text-primary/80 transition-colors">Read More →</button>
+                    </div>
+
+                    <div class="card-hover bg-white rounded-xl shadow-lg p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <span>March 5, 2025</span>
+                        </div>
+                        <h4 class="font-montserrat font-semibold text-lg text-gray-900 mb-3">Youth Engagement Initiative Launches Nationwide</h4>
+                        <p class="text-gray-600 text-sm mb-3">New program aims to involve young Armenians in political process and democratic participation.</p>
+                        <button class="text-primary font-medium text-sm hover:text-primary/80 transition-colors">Read More →</button>
+                    </div>
+
+                    <div class="card-hover bg-white rounded-xl shadow-lg p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-2">
+                            <span>March 1, 2025</span>
+                        </div>
+                        <h4 class="font-montserrat font-semibold text-lg text-gray-900 mb-3">Diaspora Support Grows for Armenia Nexus</h4>
+                        <p class="text-gray-600 text-sm mb-3">Armenian communities in US, France, and Canada express strong support for party's inclusive vision.</p>
+                        <button class="text-primary font-medium text-sm hover:text-primary/80 transition-colors">Read More →</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="btn-primary text-white px-8 py-3 !rounded-button font-medium whitespace-nowrap">View All News</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-montserrat font-bold text-4xl text-gray-900 mb-4">Official Merchandise</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Show your support for Armenia Nexus with our official merchandise. Every purchase helps fund our democratic initiatives.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=High%20quality%20Armenia%20Nexus%20political%20campaign%20t-shirt%20in%20navy%20blue%20with%20party%20logo%2C%20professional%20product%20photography%2C%20clean%20white%20background%2C%20modern%20political%20merchandise&width=400&height=400&seq=tshirt-1&orientation=squarish" 
+                         alt="Armenia Nexus T-Shirt" 
+                         class="w-full h-64 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="font-montserrat font-semibold text-lg text-gray-900 mb-2">Official Campaign T-Shirt</h3>
+                        <p class="text-gray-600 text-sm mb-4">Premium cotton blend with Armenia Nexus logo</p>
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-xl text-primary">$25</span>
+                            <button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium whitespace-nowrap hover:bg-primary/90 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Armenia%20Nexus%20coffee%20mug%20with%20party%20logo%20and%20Armenian%20flag%20colors%2C%20ceramic%20mug%20product%20photography%2C%20clean%20white%20background%2C%20political%20campaign%20merchandise&width=400&height=400&seq=mug-1&orientation=squarish" 
+                         alt="Armenia Nexus Mug" 
+                         class="w-full h-64 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="font-montserrat font-semibold text-lg text-gray-900 mb-2">Ceramic Coffee Mug</h3>
+                        <p class="text-gray-600 text-sm mb-4">Start your day with Armenian pride</p>
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-xl text-primary">$15</span>
+                            <button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium whitespace-nowrap hover:bg-primary/90 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Armenia%20Nexus%20baseball%20cap%20with%20embroidered%20logo%2C%20navy%20blue%20political%20campaign%20hat%2C%20professional%20product%20photography%2C%20clean%20white%20background%2C%20quality%20merchandise&width=400&height=400&seq=cap-1&orientation=squarish" 
+                         alt="Armenia Nexus Cap" 
+                         class="w-full h-64 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="font-montserrat font-semibold text-lg text-gray-900 mb-2">Embroidered Baseball Cap</h3>
+                        <p class="text-gray-600 text-sm mb-4">Adjustable fit with embroidered logo</p>
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-xl text-primary">$20</span>
+                            <button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium whitespace-nowrap hover:bg-primary/90 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-hover bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="https://readdy.ai/api/search-image?query=Armenia%20Nexus%20tote%20bag%20with%20party%20logo%2C%20eco-friendly%20canvas%20material%2C%20political%20campaign%20merchandise%2C%20clean%20product%20photography%2C%20white%20background&width=400&height=400&seq=bag-1&orientation=squarish" 
+                         alt="Armenia Nexus Tote Bag" 
+                         class="w-full h-64 object-cover object-top">
+                    <div class="p-6">
+                        <h3 class="font-montserrat font-semibold text-lg text-gray-900 mb-2">Eco-Friendly Tote Bag</h3>
+                        <p class="text-gray-600 text-sm mb-4">Sustainable canvas with party branding</p>
+                        <div class="flex items-center justify-between">
+                            <span class="font-bold text-xl text-primary">$18</span>
+                            <button class="bg-primary text-white px-4 py-2 !rounded-button text-sm font-medium whitespace-nowrap hover:bg-primary/90 transition-colors">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="btn-primary text-white px-8 py-3 !rounded-button font-medium whitespace-nowrap">Visit Full Shop</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-6 py-16">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="font-montserrat font-bold text-xl mb-6">Get in Touch</h3>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Your Name" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 !rounded-button text-white placeholder-gray-400 focus:outline-none focus:border-primary">
+                        <input type="email" placeholder="Your Email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 !rounded-button text-white placeholder-gray-400 focus:outline-none focus:border-primary">
+                        <textarea placeholder="Your Message" rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 !rounded-button text-white placeholder-gray-400 focus:outline-none focus:border-primary resize-none"></textarea>
+                        <button class="btn-primary text-white px-6 py-3 !rounded-button font-medium whitespace-nowrap w-full">Send Message</button>
+                    </form>
+                </div>
+
+                <div>
+                    <h3 class="font-montserrat font-bold text-xl mb-6">Connect With Us</h3>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <span>info@armenianexus.am</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <span>+374 10 123 456</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <span>Yerevan, Armenia</span>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-facebook-fill"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-instagram-fill"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-linkedin-fill"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <div class="w-5 h-5 flex items-center justify-center">
+                                <i class="ri-youtube-fill"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="font-montserrat font-bold text-xl mb-6">Stay Updated</h3>
+                    <p class="text-gray-400 mb-6">Subscribe to our newsletter for the latest updates on Armenia Nexus initiatives and events.</p>
+                    <div class="flex space-x-2 mb-8">
+                        <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 bg-gray-800 border border-gray-700 !rounded-button text-white placeholder-gray-400 focus:outline-none focus:border-primary">
+                        <button class="btn-primary text-white px-6 py-3 !rounded-button font-medium whitespace-nowrap">Subscribe</button>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <img src="https://readdy.ai/api/search-image?query=Democratic%20certification%20badge%20with%20checkmark%2C%20official%20political%20party%20verification%20symbol%2C%20clean%20modern%20design%2C%20trust%20and%20credibility%20emblem&width=80&height=60&seq=cert-1&orientation=landscape" 
+                             alt="Certified Party" 
+                             class="h-12 w-auto">
+                        <img src="https://readdy.ai/api/search-image?query=Transparency%20international%20badge%2C%20clean%20governance%20symbol%2C%20anti-corruption%20commitment%20emblem%2C%20official%20certification%20mark&width=80&height=60&seq=cert-2&orientation=landscape" 
+                             alt="Transparency Certified" 
+                             class="h-12 w-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-800">
+            <div class="container mx-auto px-6 py-8">
+                <div class="flex flex-col md:flex-row items-center justify-between">
+                    <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                        <!-- <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">AN</span>
+                        </div> -->
+                        <span><img style="width: 150px; height: 60px;" src="1.png"></span>
+                    </div>
+                    
+                    <div class="flex flex-wrap items-center justify-center space-x-6 text-sm text-gray-400 mb-4 md:mb-0">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Accessibility</a>
+                    </div>
+                    
+                    <div class="text-sm text-gray-400">
+                        © 2025 Armenia Nexus. All rights reserved. Designed By @devmafuzur
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="header-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('header');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    header.classList.add('sticky-header');
+                } else {
+                    header.classList.remove('sticky-header');
+                }
+            });
+        });
+    </script>
+
+    <script id="smooth-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    
+                    if (targetElement) {
+                        const headerHeight = document.querySelector('header').offsetHeight;
+                        const targetPosition = targetElement.offsetTop - headerHeight;
+                        
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script id="form-validation">
+        document.addEventListener('DOMContentLoaded', function() {
+            const forms = document.querySelectorAll('form');
+            
+            forms.forEach(form => {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    const inputs = form.querySelectorAll('input[required], textarea[required]');
+                    let isValid = true;
+                    
+                    inputs.forEach(input => {
+                        if (!input.value.trim()) {
+                            input.classList.add('border-red-500');
+                            isValid = false;
+                        } else {
+                            input.classList.remove('border-red-500');
+                        }
+                    });
+                    
+                    if (isValid) {
+                        alert('Thank you for your message! We will get back to you soon.');
+                        form.reset();
+                    }
+                });
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'lnFDaBRE3vdy_LsdgyCw0w';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
